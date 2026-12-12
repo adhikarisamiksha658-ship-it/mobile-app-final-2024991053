@@ -1,24 +1,23 @@
-#mobile-app-final-2024991053
+name: flutter_application_1
+description: "Sajilo Recipes, a Flutter recipe explorer app."
+publish_to: 'none'
 
-## Student Information
+version: 1.0.0+1
 
-- **Name:** Adhikari Samiksha
-- **Student ID:** 2024991053
-- **App Name:** Sajilo Recipes
-- **Framework:** Flutter
-- **Language:** Dart
-A new Flutter project.
+environment:
+  sdk: ^3.14.2
 
-## Getting Started
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.7.0
+  shared_preferences: ^2.5.6
 
-This project is a starting point for a Flutter application.
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+flutter:
+  uses-material-design: trues
