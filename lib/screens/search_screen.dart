@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../models/meal.dart';
 import '../services/meal_api.dart';
@@ -150,7 +150,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                         children: [
                                           Expanded(
                                             child: Image.network(
-                                              meal.strMealThumb,
+                                              meal.image,
                                               width: double.infinity,
                                               fit: BoxFit.cover,
                                               errorBuilder:
@@ -168,7 +168,7 @@ class _SearchScreenState extends State<SearchScreen> {
                                             padding:
                                                 const EdgeInsets.all(10),
                                             child: Text(
-                                              meal.strMeal,
+                                              meal.name,
                                               maxLines: 2,
                                               overflow:
                                                   TextOverflow.ellipsis,
