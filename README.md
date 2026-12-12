@@ -1,5 +1,12 @@
 #mobile-app-final-2024991053
 
+## Student Information
+
+- **Name:** Adhikari Samiksha
+- **Student ID:** 2024991053
+- **App Name:** Sajilo Recipes
+- **Framework:** Flutter
+- **Language:** Dart
 A new Flutter project.
 
 ## Getting Started
