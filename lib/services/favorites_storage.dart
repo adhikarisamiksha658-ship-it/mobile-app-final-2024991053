@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/meal.dart';
 
 class FavoritesStorage {
+  
   static const String _key = 'favorite_meals';
 
   // Convert a Meal object into JSON

@@ -1,8 +1,7 @@
-
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../models/meal.dart';
-import '../services/favourites_storage.dart';
+import '../services/favorites_storage.dart';
 import 'meal_detail_screen.dart';
 
 class FavoritesScreen extends StatefulWidget {
