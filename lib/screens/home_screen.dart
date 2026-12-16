@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../models/category.dart';
 import '../models/meal.dart';
 import '../services/meal_api.dart';
+import 'favorites_screen.dart';
+import 'meal_detail_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -74,15 +76,17 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
         actions: [
           IconButton(
+            tooltip: 'My favorites',
             onPressed: () {
-              ScaffoldMessenger.of(context).showSnackBar(
-                const SnackBar(
-                  content: Text('Welcome to Sajilo Recipes!'),
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const FavoritesScreen(),
                 ),
               );
             },
             icon: const Icon(
-              Icons.restaurant_menu,
+              Icons.favorite,
               color: Color(0xFF245C42),
             ),
           ),
@@ -359,9 +363,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                       context,
                                       MaterialPageRoute(
                                         builder: (context) =>
-                                            RecipePreviewPage(
-                                          meal: meal,
-                                        ),
+                                            MealDetailScreen(mealId: meal.id),
                                       ),
                                     );
                                   },
@@ -473,7 +475,7 @@ class _CategoryMealsPageState extends State<CategoryMealsPage> {
                       context,
                       MaterialPageRoute(
                         builder: (context) =>
-                            MealLoadingPage(mealId: meal.id),
+                            MealDetailScreen(mealId: meal.id),
                       ),
                     );
                   },
@@ -545,7 +547,7 @@ class _SearchResultsPageState extends State<SearchResultsPage> {
                     context,
                     MaterialPageRoute(
                       builder: (context) =>
-                          MealLoadingPage(mealId: meal.id),
+                          MealDetailScreen(mealId: meal.id),
                     ),
                   );
                 },
