@@ -65,13 +65,13 @@ class _SearchScreenState extends State<SearchScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F8F8),
+      backgroundColor: const Color.fromARGB(255, 49, 46, 46),
       appBar: AppBar(
         title: const Text(
           'Search Meals',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        backgroundColor: Colors.white,
+        backgroundColor: const Color.fromARGB(255, 112, 94, 94),
         elevation: 0,
       ),
       body: Padding(
@@ -91,7 +91,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       _searchMeals(_searchController.text),
                 ),
                 filled: true,
-                fillColor: Colors.white,
+                fillColor: const Color.fromARGB(255, 65, 62, 62),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(15),
                   borderSide: BorderSide.none,

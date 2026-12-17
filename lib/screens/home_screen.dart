@@ -61,10 +61,10 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F7F2),
+      backgroundColor: const Color.fromARGB(255, 173, 171, 156),
 
       appBar: AppBar(
-        backgroundColor: const Color(0xFFF8F7F2),
+        backgroundColor: const Color.fromARGB(255, 92, 91, 84),
         elevation: 0,
         title: const Text(
           'Sajilo Recipes',
@@ -120,7 +120,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 'Find your next favorite recipe.',
                 style: TextStyle(
                   fontSize: 15,
-                  color: Colors.grey.shade600,
+                  color: const Color.fromARGB(255, 151, 106, 106),
                 ),
               ),
 
@@ -369,7 +369,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                   },
                                   style: ElevatedButton.styleFrom(
                                     backgroundColor:
-                                        const Color(0xFF245C42),
+                                        const Color.fromARGB(255, 100, 161, 133),
                                     foregroundColor: Colors.white,
                                   ),
                                   child: const Text('View Recipe'),
